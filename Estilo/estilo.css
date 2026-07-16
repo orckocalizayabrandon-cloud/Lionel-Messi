@@ -1,0 +1,74 @@
+body{
+    margin: 0;
+    background-color: #4274D9;
+    color: white;
+}
+
+header{
+    background-color: #293681;
+    color: white;
+}
+
+h1{
+    margin: 0;
+}
+
+.card{
+    background-color: #95CCDD;
+    width: 450px;
+    padding: 15px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: black;
+}
+
+button{
+    background-color: #293681;
+    color: white;
+    width: 100px;
+    height: 30px;
+    border-radius: 10px;
+}
+
+h2{
+    text-align: center;
+}
+
+.movies{
+    display: flex;
+    justify-content: space-around;
+}
+
+.jugador{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.informacion{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #293681;
+    width: 60%;
+    padding: 15px;
+    border-radius: 20px;
+
+}
+
+.texto{
+    width: 650px;
+}
+
+footer{
+    text-align: center;
+    background-color: #95CCDD;
+    height: 30px;
+    color: black;
+}
+
+footer{
+    margin: 0;
+}
